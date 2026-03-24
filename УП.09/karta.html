@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пуховик женский - Kappa</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Kappa</div>
+            <ul class="nav-links">
+                <li><a href="#">Главная</a></li>
+                <li><a href="#">Женщинам</a></li>
+                <li><a href="#">Мужчинам</a></li>
+                <li><a href="#">Детям</a></li>
+                <li><a href="#">Акции</a></li>
+                <li><a href="#">Контакты</a></li>
+            </ul>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="#">Главная</a></li>
+                <li><a href="#">Женщинам</a></li>
+                <li><a href="#">Мужчинам</a></li>
+                <li><a href="#">Детям</a></li>
+                <li><a href="#">Акции</a></li>
+                <li><a href="#">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="product-card">
+            <div class="product-content">
+                <div class="product-gallery">
+                    <img src="image/164168810299.jpg" alt="Kappa Пуховик черный" class="main-image" id="mainImage">
+                    <div class="thumbnail-container">
+                        <img src="image/167600190299.jpg" alt="Вид 1" class="thumbnail active" onclick="changeImage(this)">
+                        <img src="image/164385580299.jpg" alt="Вид 2" class="thumbnail" onclick="changeImage(this)">
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="brand">Kappa</div>
+                    <h1 class="product-title">Пуховик женский Kappa</h1>
+                    <div class="price">4 799 ₽ <span class="old-price">6 299 ₽</span></div>
+                    <div class="color-options">
+                        <div class="color-title">Цвет:</div>
+                        <div class="color-circle active" style="background-color: #000;" onclick="selectColor(this, 'black')"></div>
+                        <div class="color-circle" style="background-color: #e4dcdf;" onclick="selectColor(this, 'beige')"></div>
+                    </div>
+                    <div class="size-options">
+                        <div class="size-title">Размер:</div>
+                        <div class="size-option active" onclick="selectSize(this)">44</div>
+                        <div class="size-option" onclick="selectSize(this)">46</div>
+                        <div class="size-option" onclick="selectSize(this)">48</div>
+                        <div class="size-option" onclick="selectSize(this)">50</div>
+                    </div>
+                    <div class="description">
+                        <p>Твой мастхэв в холодную погоду — утепленная куртка Kappa. Поможет наслаждаться каждым мгновением сезона.</p>
+                        <br>
+                        <p>Стильный и практичный пуховик, который согреет в самые холодные дни. Идеальное сочетание комфорта и модного дизайна.</p>
+                    </div>
+                    <div class="actions">
+                        <button class="add-to-cart" onclick="addToCart()">🛒 Добавить в корзину</button>
+                        <button class="wishlist" onclick="addToWishlist()">♥️ Добавить в избранное</button>
+                    </div>
+                    <div class="features">
+                        <h3>Характеристики:</h3>
+                        <ul>
+                            <li>Волокна материала отлично удерживают тепло.</li>
+                            <li>C водоотталкивающей пропиткой</li>
+                            <li>2 боковых кармана на молнии и 1 внутренний карман на молнии.</li>
+                            <li>Прямой крой</li>
+                            <li>Утяжки по низу</li>
+                        </ul>
+                    </div>
+                    <div class="product-details">
+                        <h3>Детали товара:</h3>
+                        <table class="details-table">
+                            <tr>
+                                <td>Бренд</td>
+                                <td>Kappa</td>
+                            </tr>
+
+                            <tr>
+                                <td>Сезон</td>
+                                <td>Зима</td>
+                            </tr>
+                            <tr>
+                                <td>Стиль</td>
+                                <td>Повседневный</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>О компании</h3>
+                <ul>
+                    <li><a href="#">О нас</a></li>
+                    <li><a href="#">История бренда</a></li>
+                    <li><a href="#">Карьера</a></li>
+                    <li><a href="#">Пресса</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Помощь</h3>
+                <ul>
+                    <li><a href="#">Доставка и оплата</a></li>
+                    <li><a href="#">Возврат и обмен</a></li>
+                    <li><a href="#">Размерная сетка</a></li>
+                    <li><a href="#">Уход за одеждой</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <ul>
+                    <li>Адрес: Улан-Удэ, ул. Трубачеева, д. 150</li>
+                    <li>Режим работы: Пн-Вс 10:00-22:00</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Подписка на новости</h3>
+                <p>Получайте первыми информацию о новинках и акциях</p>
+                <form style="margin-top: 15px;">
+                    <input type="email" placeholder="Ваш email" style="padding: 10px; width: 100%; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                    <button type="submit" style="padding: 10px 15px; background: #e91e63; color: white; border: none; border-radius: 5px; width: 100%; cursor: pointer;">Подписаться</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 Kappa. Все права защищены.
+        </div>
+    </div>
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <h2>Товар добавлен в корзину</h2>
+            <p>Пуховик женский Kappa успешно добавлен в вашу корзину.</p>
+            <div class="modal-actions">
+                <button class="modal-btn primary" onclick="goToCart()">Перейти в корзину</button>
+                <button class="modal-btn secondary" onclick="closeModal()">Продолжить покупки</button>
+            </div>
+        </div>
+    </div>
+    <div class="notification" id="wishlistNotification">
+        Товар добавлен в избранное
+    </div>
+    <script>
+        function changeImage(thumbnail) {
+            const mainImage = document.getElementById('mainImage');
+            mainImage.src = thumbnail.src;
+            document.querySelectorAll('.thumbnail').forEach(thumb => {
+                thumb.classList.remove('active');
+            });
+            thumbnail.classList.add('active');
+        }
+
+        function selectColor(circle, color) {
+            document.querySelectorAll('.color-circle').forEach(c => {
+                c.classList.remove('active');
+            });
+            circle.classList.add('active');
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            if (color === 'black') {
+                thumbnails[0].src = 'image/164168810299.jpg';
+                thumbnails[1].src = 'image/167600190299.jpg';
+                thumbnails[2].src = 'image/164385580299.jpg';
+            } else if (color === 'beige') {
+                thumbnails[0].src = 'image/164169290299.jpg';
+                thumbnails[1].src = 'image/164385590299.jpg';
+                thumbnails[2].src = 'image/167600200299.jpg';
+            }
+            document.getElementById('mainImage').src = thumbnails[0].src;
+            document.querySelectorAll('.thumbnail').forEach(thumb => {
+                thumb.classList.remove('active');
+            });
+            thumbnails[0].classList.add('active');
+        }
+
+        function selectSize(sizeElement) {
+            document.querySelectorAll('.size-option').forEach(option => {
+                option.classList.remove('active');
+            });
+            sizeElement.classList.add('active');
+        }
+
+        function addToCart() {
+            const modal = document.getElementById('cartModal');
+            modal.classList.add('active');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('cartModal');
+            modal.classList.remove('active');
+        }
+
+        function addToWishlist() {
+            const notification = document.getElementById('wishlistNotification');
+            notification.classList.add('active');
+            setTimeout(() => {
+                notification.classList.remove('active');
+            }, 3000);
+        }
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.mobile-menu').classList.toggle('active');
+        });
+        window.addEventListener('click',
+            function(event) {
+                const modal = document.getElementById('cartModal');
+                if (event.target === modal) {
+                    closeModal();
+                }
+            });
+    </script>
+</body>
+
+</html>
